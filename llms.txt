@@ -1,11 +1,11 @@
 # Spice Shops Directory
 
-> An independent directory of 52 verified spice shops and online spice merchants in the United States.
-> 52 listings, checked 2026-12-09. Independent directory. Not affiliated with any shop listed.
+> An independent directory of 1087 verified spice shops and online spice merchants in the United States.
+> 1087 listings, checked 2026-12-09. Independent directory. Not affiliated with any shop listed.
 
 ## What this directory is
 
-Spice Shops Directory lists real, verified spice shops — physical storefronts and online-only merchants — across 24 US states. Every listing carries its address (where published), cuisine focus, bulk/refill, single-origin and blends attributes, its source, and the date it was last checked (2026-12-09). A listing is not a test result: we have not visited or taste-tested these shops.
+Spice Shops Directory lists real, verified spice shops — physical storefronts and online-only merchants — across 50 states + DC. Every listing carries its address (where published), cuisine focus, bulk/refill, single-origin and blends attributes, its source, and the date it was last checked (2026-12-09). A listing is not a test result: we have not visited or taste-tested these shops.
 
 ## Best online spice merchants (prices checked 7 Dec 2026)
 
@@ -17,18 +17,33 @@ Spice Shops Directory lists real, verified spice shops — physical storefronts 
 - Frontier Co-op — 1 lb bulk bags from $6.78, about $1.04/oz. Best bulk value.
 - Savory Spice — Try Me packets $3.50. Best for sampling.
 
-## Categories (52 listings)
+## Categories (1087 listings)
 
 - Afghan: 1 shops
+- African: 4 shops
 - American: 1 shops
+- Asian: 13 shops
+- Bangladeshi: 1 shops
 - Barbecue: 1 shops
+- Caribbean: 2 shops
+- Chinese: 3 shops
+- Ethiopian: 4 shops
 - French: 1 shops
-- Global: 48 shops
-- Indian: 2 shops
-- Middle Eastern: 2 shops
+- Global: 575 shops
+- Indian: 363 shops
+- Italian: 1 shops
+- Mexican: 23 shops
+- Middle Eastern: 109 shops
+- Moroccan: 1 shops
+- Persian: 1 shops
+- Sichuan: 2 shops
 - South Asian: 1 shops
-- Southwestern: 1 shops
-- Tea: 15 shops
+- Southwestern: 2 shops
+- Sri Lankan: 1 shops
+- Taiwanese: 1 shops
+- Tea: 242 shops
+- Thai: 2 shops
+- West African: 1 shops
 
 ## How to choose a spice shop
 
